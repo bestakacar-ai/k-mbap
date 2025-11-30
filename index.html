@@ -1,0 +1,209 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimbap — Tarihçesi, Kültürel Kökeni ve Yapılışı</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg1: #a34409;
+    --bg2: #732b00;
+    --accent: #f2dbc8;
+    --soft: #fff1e5;
+  }
+
+  *{ box-sizing: border-box; }
+
+  body{
+    margin:0;
+    font-family: Inter, 'Noto Serif JP', serif;
+    background: linear-gradient(160deg, var(--bg1), var(--bg2));
+    color: var(--accent);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container{ max-width: 1000px; margin: 36px auto; padding: 20px; }
+
+  header{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; margin-bottom:30px;
+  }
+
+  header h1{
+    margin:0;
+    font-size:40px;
+    font-weight:900;
+    font-family:'Noto Serif JP', serif;
+    color: var(--accent);
+    text-shadow: 0 0 8px rgba(255,230,200,0.25);
+  }
+
+  nav{ display:flex; gap:18px; }
+  nav a{ color:var(--accent); font-weight:500; opacity:0.95; text-decoration:none; }
+
+  .hero{
+    display:flex; flex-wrap:wrap; align-items:center;
+    gap:20px; margin-bottom:26px;
+  }
+
+  .bubble{
+    background: rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+  }
+
+  .hero-text{ flex:1; min-width:280px; }
+  .hero-text h2{
+    margin:0 0 10px 0;
+    font-size:34px;
+    color:var(--accent);
+    text-shadow:0 0 8px rgba(255,230,200,0.18);
+  }
+
+  .hero-media{ flex:1; min-width:280px; display:flex; justify-content:center; }
+  .hero-media img{
+    width:100%; max-width:520px;
+    border-radius:16px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  }
+
+  section{ margin-bottom:36px; }
+  section h3{
+    font-size:26px;
+    margin:0 0 12px 0;
+    color:var(--accent);
+    text-shadow:0 0 10px rgba(255,230,200,0.18);
+  }
+
+  p, li{ color:var(--soft); line-height:1.7; }
+
+  ul{ margin-left:20px; }
+  ol{ margin-left:20px; }
+
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:18px;
+    margin-top:10px;
+  }
+
+  .gallery img{
+    width:100%; border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.55);
+    transition:transform .25s ease, filter .25s ease;
+  }
+  .gallery img:hover{
+    transform:scale(1.03);
+    filter:brightness(1.05);
+  }
+
+  .video-container{
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:14px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.6);
+    margin-top:18px;
+  }
+  .video-container iframe{
+    position:absolute; top:0; left:0;
+    width:100%; height:100%;
+    border:0;
+  }
+
+  @media (max-width:720px){
+    .hero{ flex-direction:column-reverse; }
+  }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header>
+    <h1>Kimbap</h1>
+    <nav>
+      <a href="#history">Tarihçe</a>
+      <a href="#culture">Kültürel Önemi</a>
+      <a href="#recipe">Yapılışı</a>
+      <a href="#gallery">Galeri</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text bubble">
+      <h2>Kimbap</h2>
+      <p>Kore mutfağının en sevilen ve taşınabilir geleneksel yemeği. Pirinç ve deniz yosunu ile yapılan renkli, doyurucu bir lezzet.</p>
+    </div>
+
+    <div class="hero-media">
+      <img src="https://i.ibb.co/jkLxyTWY/kimbap1.jpg" alt="Kimbap">
+    </div>
+  </section>
+
+  <div class="video-container">
+    <iframe src="https://streamable.com/e/1c9o7m" allowfullscreen></iframe>
+  </div>
+
+  <section id="history" class="bubble">
+    <h3>🕰️ Tarihçesi</h3>
+    <p>Kimbap, 19. yüzyıl Kore’sinde günlük hayatın vazgeçilmez bir öğünü haline gelmiştir. Japonya’daki norimaki benzerliği taşısa da iç malzemeleri ve kültürel amacı farklıdır.</p>
+  </section>
+
+  <section id="culture" class="bubble">
+    <h3>🌿 Kültürel Önemi</h3>
+    <ul>
+      <li>Pikniklerde, okul gezilerinde ve aile yürüyüşlerinde tercih edilir.</li>
+      <li>Susam yağı ile hazırlanan pirinci, çiğ balık yerine sebze, yumurta veya et içerir.</li>
+      <li>Günlük, pratik ve doyurucu bir yemektir.</li>
+      <li>Kore kültüründe paylaşımı ve aile bağlarını simgeler.</li>
+    </ul>
+  </section>
+
+  <section id="recipe" class="bubble">
+    <h3>👩‍🍳 Yapılışı</h3>
+
+    <p><strong>Malzemeler</strong></p>
+    <ul>
+      <li>2 su bardağı kısa taneli pirinç</li>
+      <li>3–4 adet nori (deniz yosunu)</li>
+      <li>1 havuç (ince uzun kesilmiş)</li>
+      <li>1 salatalık</li>
+      <li>3–4 şerit danmuji</li>
+      <li>2 yumurta</li>
+      <li>100 g ıspanak</li>
+      <li>4–5 şerit et, sosis, crab stick veya ton balığı</li>
+      <li>2 YK susam yağı</li>
+      <li>1 çay kaşığı tuz</li>
+      <li>1 YK kavrulmuş susam</li>
+    </ul>
+
+    <h4 style="margin-top:12px; color:var(--accent);">Hazırlanışı</h4>
+    <ol>
+      <li>Pirinç haşlanır, susam yağı, tuz ve kavrulmuş susam eklenir ve soğumaya bırakılır.</li>
+      <li>Havuç sotelenir, ıspanak haşlanır ve tatlandırılır, yumurtalar omlet şeklinde hazırlanır.</li>
+      <li>Danmuji, salatalık ve et şeritleri hazırlanır.</li>
+      <li>Makisu üzerine nori koyulur, pirinç yayın ve iç malzemeleri yerleştirin.</li>
+      <li>Ruloyu sıkıca sarın ve dışına az susam yağı sürün.</li>
+      <li>Bıçağı yağlayarak 1–1.5 cm kalınlığında dilimleyin.</li>
+      <li>Yanında soya sosu, turp turşusu veya acılı mayonez ile servis edin.</li>
+    </ol>
+  </section>
+
+  <section id="gallery" class="bubble">
+    <h3>📸 Galeri</h3>
+    <div class="gallery">
+      <img src="https://i.ibb.co/jkLxyTWY/kimbap1.jpg" alt="Kimbap 1">
+      <img src="https://i.ibb.co/wNL69RGd/kimbap2.jpg" alt="Kimbap 2">
+      <img src="https://i.ibb.co/HTFKQL7R/kimbap3.jpg" alt="Kimbap 3">
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
